@@ -1,0 +1,885 @@
+{
+ "date": "2026-12-13",
+ "stories": [
+  {
+   "items": [
+    {
+     "title": "Schweiz prüft 60 Massnahmen für die Pharmaindustrie",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tVG1MWkVLOEJGSDVsbEQ0Zm1fQkd0cVlFYi1XUjFZWkJNcFRySHhRY1BDQ0pqTE1UMlZPRV9sekstUFJDaXJkYk9TdHVTcEE5Y3ZCUGY4ay1nOEtObm9JVnR3dUZ6M2RsemtXWl9nby1FbjhsTFV3VHlUUzJkUG8?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 17:54:10+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Wirtschaft & Arbeit"
+  },
+  {
+   "items": [
+    {
+     "title": "Bern: Mann bei Auseinandersetzung am Bahnhofplatz verletzt",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTGc2N2IxSVBaV2laVlRVclo4Y1hVVzRRb0Y1SXVDcnlpOWhNcEtaWkpnQmlNcGl3aHo3T3FpeUd6Sjg3bjFVUEROZ3NHcVlQM09JZEJnNzBJeG5KMjFSR1o5WHVqWGxGMVBoYTY0QV8zWlA2MlAwOGtSTDU5OW1faG1mckE?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 17:32:48+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Verkehr & Mobilität"
+  },
+  {
+   "items": [
+    {
+     "title": "Neue Papierflasche hält Wasser bis zu 28 Tage frisch",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tUi1jVmg0blBqdXk1TVRNNWFmaHBScnJpbC00RTZPTTVXODdWNEVIY2xNVGVHdl9ITDViV3lCSlN3a0NQZVNCUERjaG1taFhVVTk5UEM5N0tXeGdmLWxpbWlpcGkwcEJNaUpxYzVuRnJ2QkpUVFppc2pIZHVXTzA?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 17:10:59+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  },
+  {
+   "items": [
+    {
+     "title": "Tel Aviv: 30 Festnahmen bei rechter Demonstration",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GcWFiampHaTMwN3hFN04zSEJfMW9zVlN1Vm1Dd0czaF9qcVpLc1dHTk5GeHVJY3lpRmxHbjNMdGxldTlUM0V0cVRZV1huMlRsZTIxc0dSaGo3ZjdBenBudF9GVHpqaW5qckIxUWNXa20teWxyLXNnVQ?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 16:48:07+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Sicherheit & Justiz"
+  },
+  {
+   "items": [
+    {
+     "title": "Basel: Mann in der Webergasse ausgeraubt – Täter gesucht",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcEkzcFlfVTZGbUNxYXdScjZKMS1ZUEJYMEYwbEV2UWt0a29HVTJnemhGVURsblFmMExteW1Ca1B1T25veXlnMWZkdnRPRGQyTGZXWlBvYjhncmp4TlE3RDlHVmtwU3JuT0kwMWFWY2tsWXJYSHVXZmNuV2NKdDBqNw?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 16:26:26+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  },
+  {
+   "items": [
+    {
+     "title": "Polizei erschiesst Angreifer in Wien – vier Menschen verletzt",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObXJOeTBRUUNBakVHSWVJN3NsSWFMbUtYOVA3ODU0Y3BFamxmSnk2ZlBtdktYeWs4eHhnMG1sXy1GbW9Dc2N2TzdIaE5oaS1DVWs1QVcxRWdBZGNLLUp0RzN4bzZER1dHcHgtbnBiZWlRMFNYQ2VHU3Nma3FyNmxHSUJ1b3dYVWM?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 15:42:37+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Sicherheit & Justiz"
+  },
+  {
+   "items": [
+    {
+     "title": "SVP übernimmt Asylwesen nicht: Wermuth attackiert \"Partei der Drückeberger\"",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYjJxRWlTbzJ5d1p2T2I5Y1FPZHRPaTFEbnhPbFBjVnBtN21aUDg2UmE0ZkRlYnRDQ2tWMWtfQVhzVV9XemZsekdWbl9IRmt4aG9NaWFjQ0R2NEJIWGVTZGFwRXBjVXFPak9NYm53VXZBWXoxWDQzSkRRZDZlREVKX25wNHJZSlVYWXUwQnkzWjlFYmhLN0duLUFTdXlYbVlTMW5IaGp1d3JZQzQ?oc=5",
+     "source": "bz Basel",
+     "published": "2026-12-13 15:30:00+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Wahlen & Abstimmungen"
+  },
+  {
+   "items": [
+    {
+     "title": "Rothrist AG: E-Scooter-Lenker fährt nach Kollision weiter",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2N2ZUxZVnBsaUdkSXNYcHlxQ1FZbW1GSzFuZE52dW4wcnFjd0xxSTJXM19xUk41MVpmRW5pb3A2TDNLczhGUEpURFk1R1ByNzFldVozUEZ5TnJ1Y3RyN0Myd2ViWDFucGpnNWtlQkNOQjQ1UV9WN09NZTFTaFNQSWItYjI?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 15:20:06+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  },
+  {
+   "items": [
+    {
+     "title": "Carlo Spiller's Geschichte vom Rande der Stadt",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOHRfT2J4cHpOYW1kbDdUeFdMRFRTa1pzM1Jvcl9JMWdlSi1RejFqejd4ME9iTDdxVmxqWkQwS05LNGNVQkFVNzBtZ1loYUg2UldJMHI1V2hsUzhNZUk0VDRxY1pCczZXX0dhM2VOOFVLUzhkLTFxZUpaOE94aUx6RlhtUTBWQQ?oc=5",
+     "source": "radiox.ch",
+     "published": "2026-12-13 14:56:49+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Kultur & Gesellschaft"
+  },
+  {
+   "items": [
+    {
+     "title": "Aarburg AG: Telefonbetrüger erbeuten Schmuck im Wert von Zehntausenden",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0J1Q3c4cGlXN04xLXc0MWVFQXhtMzNuVzlNSERQX21KLUU5Q1lHLTVrSnJmb0RiVXBweUNNa1dQSnQwT1Y3WXNLczM0c1IxWkFfMWZDSnNmNEJPLVF0Y3M0WkxQOGEtaU5qMnM3OWFKSkpZQUtEQ1pQOWk3LTNzZHR4cHFMWlRXdnZ4RURIQjFVLXhQRHc?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 14:36:39+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  },
+  {
+   "items": [
+    {
+     "title": "Basel verliert in Sion dramatisch und verliert an Boden – Lugano wieder Leader",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaW5naGpZMm5vWlZRQXQwLWlVenhhTGcwQkplT29rWmZicmdWNGk5MXFmX3NNZm9uX0Fxakh4ejVRUmtaWWxPVUQwVVVhY2xtWUFOSkpNYk9wby1ZdGFDbmRZeDR4T2JRZHk2cllldGRSYURQY2tQMkdKN1JDTk0wZk05Q20xMHMzOUdJeGNmZFJqWExHMkt5Qjc5ck1CcnlKdnNabTBnbEk1VUdKa1Z0X3pCSHU?oc=5",
+     "source": "Watson",
+     "published": "2026-12-13 14:30:00+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  },
+  {
+   "items": [
+    {
+     "title": "Sion vs. FCB – hier gibt es das Super-League-Spiel im Liveticker",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPanhiVDNuNW9nVGM4dm1XN3VRRHYtejB0ZGt3TlBlQ3VJZjRPNi1adTlVdzdvbE9tSVhvMjdYM3NfRGlFSDJ4ME5rR3kzWEJlZkpaRzJfd2w1TmptWW1SQThQeDFEanBkd0c3MThvdVpjRUd4dkdPTmpqRkM1ZzUwVS1LYjJJMjJoUHV5QWdVS1RVTENrM2hZcVVBcXJHY2VuXzBJckkycEJvaU1MWGZz?oc=5",
+     "source": "Watson",
+     "published": "2026-12-13 14:30:00+00:00",
+     "teaser": "",
+     "kind": "medien"
+    },
+    {
+     "title": "FC Luzern vs. Servette – hier gibt es das Super-League-Spiel im Liveticker",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdDlGc3JxODlZTXdQQXVvV05WckZLWkRCNGZsbmQ3b3VkcFJmeUpnbFRtVndDeGdjcjJkMG54bk1wMDlOMjdHaHd4YWRBUUx4QWdyN1dISkpOWVdxWGg1WXZxd1JyVUR6c2FTWklLWk5qV1F2bDM0ZWdDa1hOVk0xZllSQ0U4X1dwaE5rcmJ6M2JkeEJPTzE2LUEwWDNRbU90c19rWkp5UVd6Zw?oc=5",
+     "source": "Watson",
+     "published": "2026-12-13 12:02:00+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Kultur & Gesellschaft"
+  },
+  {
+   "items": [
+    {
+     "title": "Zürich: Polizeieinsatz beim Fussballderby zwischen FCZ und GC",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObmtOVzZlcXo1Tjg2ZVlVR21KQW9qM0FTZTBzTzMxYmVnYjVEYW5xdU0xcXNTbEVUMl81S280a25qc240azJ2Z2VyUFYzNW51VTBQVmRIZ3RTNkJQR2x4UGtuWVh0a0xnREtBa0daNi1HZUFMaS1lSzNxY3V3V1JpUjZLOXd1TTkxeHc?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 14:14:40+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Sicherheit & Justiz"
+  },
+  {
+   "items": [
+    {
+     "title": "Basel: Unbewilligte Demonstration mit rund 100 Teilnehmenden",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaGN5SnREQ0pyMW10cEl2TklSNzRPM0txUi1JRFFGbFNoM2ZBNjJHRHJNZXNPZVpIcXFmVzhwMzVMeHhGWTUyNDQ5R0k0Q1p0ZkhVa3VQLVo3eTJSZElPWEYzQzd5RHNmczhLVGlNMWwzWGg1UXNuVE4zSkw4b25TMDh3YlBlVkE?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 13:52:25+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Sicherheit & Justiz"
+  },
+  {
+   "items": [
+    {
+     "title": "Basel-Landschaft: 30 Personen unter Einfluss am Steuer",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xTVlkQnc4bzV3SzZDR3piaThoSjhIUjItTERwdHpwQ21mRkxxbDM2czJRYUZINFhYLVk1THNvZ0x1Wnhja2c3Q3J0ZzNfeWdBaDNqNjFxRlFGa0U1eFJpWnNKRGFKdHdpWTdtVl9VOFR2UFZidjltdm5wWXVZR0E?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 13:30:54+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Finanzen & Steuern"
+  },
+  {
+   "items": [
+    {
+     "title": "Wangen SZ: Auto kippt nach Kollision mit parkiertem Fahrzeug",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ2I3Sy1ZaV9WSWMxYnRKVE8yQ0VJU20wX2trTmppVU9BNWNiQ0w2NktnYWk3T19Qc3BGMGdacVFHR0VUZ01Db0V3c0hlR1BudXJrUDJnV1ZNeG5KUzZ5aHh3N1FBQVNST01jd2ZObWpqb0tTWE5xd2V2UFI5WnhYbkpPaGJfMXc?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 11:13:13+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  },
+  {
+   "items": [
+    {
+     "title": "St.Gallen: Stadtpolizei hält zehn fahrunfähige Personen an",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm1FS0hRWHNVb0pKX1JzUHBvOHZINW83b1F5ZGhrU2JqX3dhMWtVYTVwWjEwcE9IbTllcERjVGdxLVRWaVlzSEtScFlfMVVGbklpaGJTZnViZF9SR2tNQ25vam0yM1ZGbm5MUWFJX1VzdGlMUHYtQlRjQXJ2OW8teFpPN0dKTTQ?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 10:30:10+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Sicherheit & Justiz"
+  },
+  {
+   "items": [
+    {
+     "title": "Mit 250 km/h unter der Erde: Ab dem 13. Dezember rollen Züge durch den neuen Tunnel Rastatt",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUmdNUnhsN0tEWDUwTHpWNzBGcndudWJTdThZQlBGWXNJMDZlbTRHWmtrNy0zZXAyQ05ha2ZOcHFHQlZVdWROcm5BT1paX3l5UHc5NG5wLU5sQWJpb3dOdDliZzNVcHZGVFRrZzQxQW9fbDlBRmJsdjJpaElUbGktTkhSNFRVUjV1WXN6dnpTaERqQlNFTjE0dTZoaEhuLV9HUi1mVGU2V2NYV3RYaDBPYjAtX1NGT3VLVWpDQi0xdEhaY1B6Tk1XYUZ3UlpDOUlCYW5sSlg4czNseXRLdU84d3lEdjdnVjZtbmppUktjc3dsSHRpaDJkVXh2MGtBY3E3?oc=5",
+     "source": "DB Konzern",
+     "published": "2026-12-13 10:21:17+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  },
+  {
+   "items": [
+    {
+     "title": "Zollikofen BE: Brand macht drei Wohnungen unbewohnbar",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XS3pWOWZVNWVXV092RloxYUljN3hTZHZJZjRoMlN0WHZsUGJ1X2VzVzUzZ2dqbUlvNUM1QmkteFdDZDFCV0UyUDFGV2VhZlZSOW1oczhJaHZnaGpmWXEwa0Q3QmFlUUJRc1hIb0Z1ZDhkMGJGbnhjNkxWOXJQZw?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 09:02:03+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Wohnen & Stadtentwicklung"
+  },
+  {
+   "items": [
+    {
+     "title": "Tory-Chefin Badenoch treibt Linke zur Weissglut – und will mehr Schweiz in Grossbritannien",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXRKZ1dsNGxqS3h0cnBRaHZBWmFKLWdaSmhONnFJTExNMEVxS3lvUkFCQU9wS1NwaklNeFZsU0RSY0h0bENtUVhhaUNjcEFpSFAwOVFQX00yRGMzX0JwNXY4b09pQmRUS2tyU3puTFNSajVPeHMzZWlkamdhSzlfTjJ1ZEN5RkpEYWZVbmVNaFJBRml2cG4tVGpJYlBDX3pKb3YtbDA2WGF3TlpHb3c?oc=5",
+     "source": "bz Basel",
+     "published": "2026-12-13 09:00:00+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  },
+  {
+   "items": [
+    {
+     "title": "Basler Forschende entwickeln ressourcensparende KI",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUDVtUUJ1Rnk4N0ZoY0l3RXBySmsyb3FmZFNIX3ZXWjZHVE1iMGN2MnZpTVpEcEJRZ2Nxc3BFMFdmM203Ml83Mzd5WlJWeS1UaFhlMW1nMFNhUzVDWkVsT3U1U011b1R1NnBtQlFSOG9IRU5lYkV2bDVwcUpFOGV3WWFaeEpCY0UzOUVfUlF3YmEwcFJubXlpX2R1ZDdwX1hEV050dk5hYnJJeU9jcDVsTnRyQ24xVDZ4OHU4ZQ?oc=5",
+     "source": "Watson",
+     "published": "2026-12-13 08:21:49+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  },
+  {
+   "items": [
+    {
+     "title": "Sursee LU: Grossbrand zerstört Schreinerei im Industriegebiet",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc3N3cUxIU0x2ckc1dE0yUVRVNnhlMFVUQ1p2SXJIU01oRU8wMmJ4OXVnUjlOY1JIcFQtNFc1MWJudy1UZXJWckFKM3BSdDA5LUtSZjF6eWRjeFd1QmU3YnRVejB4cUFxdUs4MDJhaFh2X25xXzZOckVkZ0pqUkR1OTc3dlE2YXZ0MWc?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 08:18:44+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  },
+  {
+   "items": [
+    {
+     "title": "Triboltingen TG: Autofahrer kommt von Strasse ab und verletzt sich",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSDdwQ1htX3NNcWdULTIzWEhOV21sY25wbU5zOVFWRUVvOHZuV0hZem1ZWWNSN21rdkVEa1M5SkEwRzhqOEQ3NXUwVV92cGthTHRxUlJQSWU0c2o3T09maURnQVlwVjctLW9wU1NTTC1DQVpPNGxMaFFjN3EyZjQ2b2U0MFBaRWdWeHpzSkNtRQ?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 07:56:31+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Verkehr & Mobilität"
+  },
+  {
+   "items": [
+    {
+     "title": "Sonntagspresse: Chiesas Aufträge, Weidel in der Schweiz, unfreiwilliges Bordell",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdk5ZbTZBUmV2dXp4a253dHBrb19LeDdld2hfZklaTFc0MkZnTHhTUGJfWnlKbEE1UURaeDFFWEFGcXJaNk5SZmQtSzE3U0hvcGVJdFhtd0lSZVBpUE1ka0Q5dHYwdERIXzBxV2w0QzlfdEpDcGp0UmVILUVyTVNlNkVYemdRXzhIOXcwQWdkYVd3OWtLV3lSUWNWWjlGc2t6dFd6Z2JiVlV5c0FQVHNFT21IWl90ZWoyOWtV?oc=5",
+     "source": "bz Basel",
+     "published": "2026-12-13 07:21:39+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  },
+  {
+   "items": [
+    {
+     "title": "Radar Schweiz am 13. Dezember – drei Daten, die am Sonntag zählen",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oSGFqZU44eE1jeFk4WDdiZjBIa0tsQ3B1MXFLTzB1N01nalN4M2gxU1A0MU9tRXBkQW1XY05aSGtqN3hJMmNnZFdqX0pveEdGcDdtUl9VTVJQWG5EWkVsQTdKNA?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 05:35:00+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  },
+  {
+   "items": [
+    {
+     "title": "Radarkontrollen im Tessin – welche Woche am 13. Dezember gilt",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1LWs3ZUZDTGNvc3Z2ajNuMGpHQUVFc1dQRVY5WnBOekpELUxLb3VuMEtKbFJXTlNTa3BjSUpWS3luWHBGMS0zS0QtNzd2a2ZrRTJ0dXdHYTM0M1ZwOElEdTVXR00?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 05:30:00+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  },
+  {
+   "items": [
+    {
+     "title": "Radar im Thurgau – was die Polizei veröffentlicht",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rLWZfQ2JkR1l5N0lKYlJrMUt5N1VVVnd5TUQwb1o5c09oMm1FZnlfLTB1RG9TdlNneUIzMjc4Mm9STnh6TDF5YVVaOWUwVExpY3M5OS0tdFVKdVhtdDVkNHgzdy1jUQ?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 05:26:00+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Sicherheit & Justiz"
+  },
+  {
+   "items": [
+    {
+     "title": "Radar in Schwyz – weshalb die Grafik keinen Tagesstand liefert",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81UVFTWndxTFdmSktPczQteDFxaTJnU3J0ejU3VUZUMVN1VkdEVjhycDRacjlJc1k2LXYxeEhkWE1SLTBMR1JlY1l2SVlOcmpyR0VIcVNqMFdkeDRmWFdiamlqMkY?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 05:14:00+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  },
+  {
+   "items": [
+    {
+     "title": "Radar in Schaffhausen – was hinter den Kartenpunkten steckt",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03R05FVXNFd1lMWUs3VkQ5R1lUVktlR3NSUXFwODBXSnczWVNkZ3VNMVdwaXhIUlBkcmkxZGV4TWxFbHVteXZ0NXZIczJoSVlPV1VJQUVTNHZVWHRibWRVSXNZLTZ2WkpmM0Izeg?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 05:10:00+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  },
+  {
+   "items": [
+    {
+     "title": "Radarkontrollen in Bern – was die Gemeindezahlen messen",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CYm9WRXZuRllKLU8xc3d4a3FfOEI3eGtaQ25RcTlBajY4VFRibUNuNkwwcVhxOENoWEhvNkxnVlQ2c19VSzZhWXBTTHl3azJqTzdDNGVYd1Voc2lJZlUtSXZ3?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 05:06:00+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Wirtschaft & Arbeit"
+  },
+  {
+   "items": [
+    {
+     "title": "Radar in Basel-Stadt – was die Übersicht vom Februar erfasst",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iRTNSdTgxTmM3b0Y1Y1FUZUNnMy0zSENmbGs3aThIamdTVnJIaVpDOWlrMjg3UkZyOGpka25pVDJxZzlnbzFfaWg3LUFtUFp0RF9MQXhQWjRDNlUxUXBRZ2ljazlxRTU5YTlJ?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 05:02:00+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  },
+  {
+   "items": [
+    {
+     "title": "Radar im Baselbiet am 13. Dezember – wie lange die Liste reicht",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE80X1dEWGszOXAwZnZwdjdpY25weFRWOWdEaHUyUzNOdFQ2WXk3dGoyNkItQWdwVnk4Z182eExYcExHSG5YeGpaV0hxSERMZExFNDY3SHZ3dl9EVTJrOTExNkJETmpyOTlJNmtmWEtIaERuQQ?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 04:58:00+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Partnerschaft BS/BL & Region"
+  },
+  {
+   "items": [
+    {
+     "title": "Radarkontrollen in Luzern am 13. Dezember – was die Karte zeigt",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRERLWkFTOWlvSDNFdV9Bb2gwdGtTTzlndmpldkw0UmFWYVFualYtTkhoZ182TkMtd1Y4VklJaWFiQWNocUVMNWFZUEgzd3BEX2NIS3E3TUtjZmh4RVNYM01xeEQ?oc=5",
+     "source": "imTicker",
+     "published": "2026-12-13 04:50:00+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  },
+  {
+   "items": [
+    {
+     "title": "Nach Grabers Rückzug: Neue Recherchen stellen schwere Vorwürfe infrage",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaDV6VW9PRWZKRS1BNnhVdFdhTEduaHlPdlBUVzdGSHFUZEFudWhNc19wcTg3cVJsMllwRGRfZEJRWjFMeUZXNnBhbWlqb2NxYzl6alJqRXBmTGJ1cUtUQ09IVmpmam5ZZzBDa19JTjZqZTVoMnNtdkhQeWkwTFlGeEd1TmFpVmZqTGtuakpkQUVaTVJmUmd3bzE0dnNjRF81US0tbHJWaExKOTNDSTZkYkxRaG9GWm9BYnhmTHdR?oc=5",
+     "source": "Watson",
+     "published": "2026-12-13 03:41:28+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Wirtschaft & Arbeit"
+  },
+  {
+   "items": [
+    {
+     "title": "punkt6 vom 12.12.2026",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MLTF6YmpiUG9Id2ZkazIxamhNY1BNMEFKcGgyS3I4aFJONnR6dENTQklPeFlqRnpzWldfNzJZWnRvYXdCLXp6cEFYd3RLQ3JQOG02ZHNraw?oc=5",
+     "source": "Telebasel",
+     "published": "2026-12-12 21:07:10+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  },
+  {
+   "items": [
+    {
+     "title": "Bern hat vergessen, woher der Wohlstand kommt.",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOVI5NnRIemtWNXVYeTNXS0NMX1RlQkdZS1RnRlF1eHZZY2VBSjBGR0M0ODVQRUR5eVRGRTFCU2w2UktkLVhmb2M1WkVEUUtoT2MyWkNGMXVfRU5NU3ZCSjFtb0xtMldyU2JqSGtyZGFFQUNVeHI3NGVZWW1YVE1lbnExRGlsU1lIVDdocldrVGZEU3hlWnc?oc=5",
+     "source": "Blick",
+     "published": "2026-12-12 19:17:56+00:00",
+     "teaser": "",
+     "kind": "medien"
+    }
+   ],
+   "topic": "Weitere Themen"
+  }
+ ],
+ "parlament": [
+  {
+   "title": "Anzug Armin Cem Kieser und Konsorten betreffend Pilotprojekt für einen besseren Zugang zu Verhütungsmitteln",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5560",
+   "source": "Grosser Rat BS",
+   "published": "2027-01-13 00:00:00+01:00",
+   "teaser": "26.5560",
+   "kind": "parlament"
+  },
+  {
+   "title": "Wahl eines Mitglieds der Geschäftsprüfungskommission (Nachfolge Barbara Heer, SP)",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5542",
+   "source": "Grosser Rat BS",
+   "published": "2027-01-13 00:00:00+01:00",
+   "teaser": "26.5542",
+   "kind": "parlament"
+  },
+  {
+   "title": "Wahl eines Mitglieds der Bau- und Raumplanungskommission (Nachfolge Maria Ioana Schäfer, SP)",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5558",
+   "source": "Grosser Rat BS",
+   "published": "2027-01-13 00:00:00+01:00",
+   "teaser": "26.5558",
+   "kind": "parlament"
+  },
+  {
+   "title": "Wahl eines Mitglieds der Gesundheits- und Sozialkommission (Nachfolge Melanie Nussbaumer, SP)",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5557",
+   "source": "Grosser Rat BS",
+   "published": "2027-01-13 00:00:00+01:00",
+   "teaser": "26.5557",
+   "kind": "parlament"
+  },
+  {
+   "title": "Motion Heidi Mück und Konsorten betreffend Schaffung eines bikantonalen / regionalen Mädchenhauses",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5563",
+   "source": "Grosser Rat BS",
+   "published": "2027-01-13 00:00:00+01:00",
+   "teaser": "26.5563",
+   "kind": "parlament"
+  },
+  {
+   "title": "Motion Nicola Goepfert und Konsorten betreffend Bargeldzahlung bei öffentlichen Dienstleistungen gewährleisten",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5564",
+   "source": "Grosser Rat BS",
+   "published": "2027-01-13 00:00:00+01:00",
+   "teaser": "26.5564",
+   "kind": "parlament"
+  },
+  {
+   "title": "Anzug Brigitte Kühne und Konsorten betreffend der Neuausschreibung des öffentlichen Veloverleihsystems",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5483",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5483",
+   "kind": "parlament"
+  },
+  {
+   "title": "Anzug Eric Weber betreffend Abschaffung der Papierzeitungen",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5500",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5500",
+   "kind": "parlament"
+  },
+  {
+   "title": "Motion Annina von Falkenstein und Konsorten betreffend Aufschub der Sperrung des St. Alban-Grabens und der Elisabethenstrasse für den Motorfahrzeugverkehr",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5503",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5503",
+   "kind": "parlament"
+  },
+  {
+   "title": "Motion Daniel Albietz und Konsorten betreffend Einführung einer verbindlichen baurechtlichen Auskunft («Baurechtsruling»)",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5522",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5522",
+   "kind": "parlament"
+  },
+  {
+   "title": "Motion Benjamin van Vulpen und Konsorten betreffend rasche und flächendeckende Stärkung der Prävention gegen gewaltbegünstigende Männlichkeitsnormen sowie frauen- und queerfeindlicher Radikalisierung",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5523",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5523",
+   "kind": "parlament"
+  },
+  {
+   "title": "Anzug Brigitte Gysin und Konsorten betreffend Ethikunterricht und religionsbezogene Bildung an den Volksschulen",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5519",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5519",
+   "kind": "parlament"
+  },
+  {
+   "title": "Anzug Oliver Thommen und Konsorten betreffend Inklusion von neurodivergenten Personen",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5525",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5525",
+   "kind": "parlament"
+  },
+  {
+   "title": "Interpellation Nr. 133 Eric Weber betreffend Kauf vom Badischen Bahnhof",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5540",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5540",
+   "kind": "parlament"
+  },
+  {
+   "title": "Interpellation Nr. 135 Raffaela Hanauer betreffend Schutz der Bevölkerung vor Fluglärm - Möglichkeiten für die Bevölkerung und Verantwortung des Regierungsrats",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5546",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5546",
+   "kind": "parlament"
+  },
+  {
+   "title": "Interpellation Nr. 138 Jérôme Thiriet betreffend Velofallen in der Neuweilerstrasse",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5550",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5550",
+   "kind": "parlament"
+  },
+  {
+   "title": "Bericht der Finanzkommission zum Budget 2027 und Mitbericht der Bildungs- und Kulturkommission zum Budget 2027 der fünf kantonalen Museen",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5533",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5533",
+   "kind": "parlament"
+  },
+  {
+   "title": "Petition P521 \"Wanderausstellung 'Versorgt, verdingt, vergessen?' - Weiteraufarbeitung des Themas",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5511",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5511",
+   "kind": "parlament"
+  },
+  {
+   "title": "Schriftliche Anfrage Harald Friedl betreffend Ladestationen für Elektrofahrzeuge des Kantons",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5559",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5559",
+   "kind": "parlament"
+  },
+  {
+   "title": "Schriftliche Anfrage Armin Cem Kieser betreffend flexible Markierungspfosten im Strassenverkehr",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5561",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5561",
+   "kind": "parlament"
+  },
+  {
+   "title": "Interpellation Nr. 136 Alex Ebi betreffend Verlängerung Asylunterkunft Erlenmattplatz entgegen den ursprünglichen Versprechungen von Regierungsrat Kaspar Sutter",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5548",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5548",
+   "kind": "parlament"
+  },
+  {
+   "title": "Interpellation Nr. 140 Barbara Heer betreffend selbständig und sicher auf dem Schulweg",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5552",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5552",
+   "kind": "parlament"
+  },
+  {
+   "title": "Interpellation Nr. 141 Anina Ineichen betreffend Auslagerung des kantonalen VPN und Web-Proxys",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5553",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5553",
+   "kind": "parlament"
+  },
+  {
+   "title": "Interpellation Nr. 142 Oliver Thommen betreffend Information der Kitas",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5554",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5554",
+   "kind": "parlament"
+  },
+  {
+   "title": "Schriftliche Anfrage Philip Karger betreffend Kleinstnutzung auf öffentlichem Grund",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5566",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5566",
+   "kind": "parlament"
+  },
+  {
+   "title": "Motion Joël Thüring und Jenny Schweizer betreffend Lehrplan 21 kritisch überprüfen - weniger Bürokratie, mehr Unterricht und klare Leistungsanforderungen",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5494",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5494",
+   "kind": "parlament"
+  },
+  {
+   "title": "Motion Edibe Gölgeli und Konsorten betreffend schnellere Abklärungen und bessere Begleitung für neurodivergente Menschen, insbesondere mit Autismus und AD(H)S",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5501",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5501",
+   "kind": "parlament"
+  },
+  {
+   "title": "Motion Jessica Brandenburger und Konsorten betreffend barrierefreie und inklusive Spielplätze in Basel-Stadt",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5521",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5521",
+   "kind": "parlament"
+  },
+  {
+   "title": "Anzug Armin Cem Kieser und Konsorten betreffend Datenqualität im First-Responder System: Resultate korrekt messen",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5516",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5516",
+   "kind": "parlament"
+  },
+  {
+   "title": "Anzug Franziska Stier und Konsorten betreffend Gewalt gegen Angestellte im öffentlichen Dienst-Schutzrechte stärken, Ursachen bekämpfen, Prävention verbessern",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5526",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5526",
+   "kind": "parlament"
+  },
+  {
+   "title": "Motion Sasha Mazzotti und Konsorten betreffend verbindliche Hitzeschutzstandards und Sanierungsprogramm für Basler Schulgebäude",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5527",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5527",
+   "kind": "parlament"
+  },
+  {
+   "title": "Motion Beda Baumgartner und Konsorten betreffend Vereinheitlichung des Geltungsbereichs des kantonalen Mindestlohns",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5524",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5524",
+   "kind": "parlament"
+  },
+  {
+   "title": "Anzug Lisa Mathys und Konsorten betreffend Eignerstrategie für die BKB muss Teil der Scope 3-Strategie des Kantons sein",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5528",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5528",
+   "kind": "parlament"
+  },
+  {
+   "title": "Interpellation Nr. 131 Maria Ioana Schäfer betreffend zunehmende Gewalt gegen Gesundheitspersonal - Schutz verbessern, Mitarbeitende stärken",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5537",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5537",
+   "kind": "parlament"
+  },
+  {
+   "title": "Schriftliche Anfrage Remo Gallacchi betreffend Sport auf Sekundarstufe II",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5539",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5539",
+   "kind": "parlament"
+  },
+  {
+   "title": "Schriftliche Anfrage Harald Friedl betreffend eine mögliche Beteiligung des Kantons Basel-Stadt an der Planung zur Reaktivierung der Kandertalbahn",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5544",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5544",
+   "kind": "parlament"
+  },
+  {
+   "title": "Interpellation Nr. 139 Lisa Mathys betreffend TNW-Tariferhöhungen im Widerspruch zur Klima- und Mobilitätsstrategie",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5551",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5551",
+   "kind": "parlament"
+  },
+  {
+   "title": "Wahl des Ersatzmitglieds des Oberrheinrates (Nachfolge Seyit Erdogan)",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5547",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5547",
+   "kind": "parlament"
+  },
+  {
+   "title": "Wahl des Präsidenten / der Präsidentin der Bau- und Raumplanungskommission",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5480",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5480",
+   "kind": "parlament"
+  },
+  {
+   "title": "Rücktritt von Johannes Barth als Mitglied des Grossen Rates per 23. Februar 2027",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5555",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5555",
+   "kind": "parlament"
+  },
+  {
+   "title": "Petition P520 \"Basel, stay open!\"",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5510",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5510",
+   "kind": "parlament"
+  },
+  {
+   "title": "Interpellation Nr. 134 Harald Friedl betreffend Luftmessungen auf dem Rosental-Areal",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5545",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5545",
+   "kind": "parlament"
+  },
+  {
+   "title": "Interpellation Nr. 137 Michael Graber betreffend Erfahrungen, Risiken und Kosten bei der Sozialhilfe-Software «Citysoftnet»",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5549",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5549",
+   "kind": "parlament"
+  },
+  {
+   "title": "Anzug Amina Trevisan und Konsorten betreffend gezielte Informationskampagne zur Einbürgerung",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5499",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5499",
+   "kind": "parlament"
+  },
+  {
+   "title": "Motion Luca Urgese und Konsorten betreffend parlamentarische Genehmigung von Mehrkosten bei kantonalen Bauprojekten",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5502",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5502",
+   "kind": "parlament"
+  },
+  {
+   "title": "Anzug Maria Ioana Schäfer und Konsorten betreffend Förderung von Erste-Hilfe- und BLS-AED-Kompetenzen in der Bevölkerung",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5517",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5517",
+   "kind": "parlament"
+  },
+  {
+   "title": "Anzug Joël Thüring und Lukas Faesch betreffend Verzicht auf Werbekampagnen der Kleeblatt-Dienststellen",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5518",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5518",
+   "kind": "parlament"
+  },
+  {
+   "title": "Anzug Hannes Hui und Konsorten betreffend Kälte aus Abwärme - Nutzung der sommerlichen Überschusswärme der KVA für Absorptionskältemaschinen",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5520",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5520",
+   "kind": "parlament"
+  },
+  {
+   "title": "Interpellation Nr. 130 Brigitta Gerber betreffend den Umzug des Basler Präsidialdepartements und die Veloparkplatzsituation in der Innenstadt",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5534",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5534",
+   "kind": "parlament"
+  },
+  {
+   "title": "Antrag Oliver Bolliger und Konsorten auf Ergreifung des Standesreferendums gegen den Bundesbeschluss vom 2. Oktober 2026 über die Genehmigung des Freihandelsabkommens zwischen den EFTA-Staaten und Mercosur",
+   "link": "https://grosserrat.bs.ch/?gnr=26.5536",
+   "source": "Grosser Rat BS",
+   "published": "2026-12-09 00:00:00+01:00",
+   "teaser": "26.5536",
+   "kind": "parlament"
+  }
+ ],
+ "summary": [],
+ "errors": []
+}
